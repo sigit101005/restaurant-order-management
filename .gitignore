@@ -1,0 +1,25 @@
+# Environment dan konfigurasi rahasia
+.env
+.env.*
+!.env.example
+
+# Git
+.git
+
+# File sementara dan log
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Backup database
+*.bak
+*.old
+
+# Cache
+.cache/
+
+# File pengujian dan akun demo
+seed_users.php
+test_connection.php
+test_oop.php
