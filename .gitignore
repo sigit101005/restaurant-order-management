@@ -23,3 +23,6 @@ Thumbs.db
 seed_users.php
 test_connection.php
 test_oop.php
+
+# Composer dependencies
+/vendor/
