@@ -1,4 +1,3 @@
-
 FROM php:8.3-apache
 
 # Instal dependensi sistem untuk ekstensi PHP
